@@ -1,9 +1,9 @@
 # 簡介
-* PHP MVC - Tailor-made網頁設計及功能
-* WordPress - 企業網站、網上商店
-* 主打iOS app (SwiftUI)
+* PHP MVC (Laravel、CakePHP) - Tailor-made網頁設計
+* WordPress (大量Theme及Plus-in) - 適合企業網站、網上商店
+* 主打iOS app (SwiftUI) - iPhone 及 iPad application
 
-如果您有任何其他問題，歡迎隨時與我聯繫。
+如果您有任何其他問題，歡迎隨時與我聯繫，期待能有機會與您合作。
 
 # iOS application
 * [搭巴士去](https://apps.apple.com/hk/app/%E6%90%AD%E5%B7%B4%E5%A3%AB%E5%8E%BB/id6747990521?l=en-GB)
